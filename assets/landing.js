@@ -2,10 +2,9 @@
 
 /* ===================== CONFIG — fill these before going live ===================== */
 var PLATEJAM_CONFIG = {
-  // App Store page (https://apps.apple.com/app/idXXXXXXXXXX).
-  // null until the App Store page exists: the button shows 'iPhone: coming soon'
-  // (when it is set, the howto texts below can go back to a store-neutral "Download it")
-  appStoreUrl: null,
+  // App Store page (live since November 2026). No country in the link: Apple opens the visitor's own store.
+  // null would turn the button back into a muted 'iPhone: coming soon' label (the howto texts are store-neutral)
+  appStoreUrl: 'https://apps.apple.com/app/id6829616198',
   // Google Play page — the package id is final once uploaded
   playStoreUrl: 'https://play.google.com/store/apps/details?id=com.platejam.game',
   // the app's custom URL scheme (iOS Info.plist CFBundleURLTypes / Android intent-filter)
@@ -30,7 +29,7 @@ var PLATEJAM_CONFIG = {
       appStore: 'Download on the App Store',
       iphoneSoon: 'iPhone: coming soon',
       play: 'Get it on Google Play',
-      howto: 'Already have Plate Jam? Tap “Open in Plate Jam”. New here? Get it on Google Play, then come back to this page and tap “Open in Plate Jam” to play the challenge.',
+      howto: 'Already have Plate Jam? Tap “Open in Plate Jam”. New here? Download it, then come back to this page and tap “Open in Plate Jam” to play the challenge.',
       invalid: 'This challenge link is incomplete. Ask your friend to send it again!',
       noChallenge: 'Get Plate Jam and challenge your friends!',
       seconds: '{s}s',
@@ -47,7 +46,7 @@ var PLATEJAM_CONFIG = {
       appStore: 'Scarica su App Store',
       iphoneSoon: 'iPhone: in arrivo',
       play: 'Scarica su Google Play',
-      howto: 'Hai già Plate Jam? Tocca “Apri in Plate Jam”. Non ce l’hai? Scaricalo da Google Play, poi torna su questa pagina e tocca “Apri in Plate Jam” per giocare la sfida.',
+      howto: 'Hai già Plate Jam? Tocca “Apri in Plate Jam”. Non ce l’hai? Scaricalo, poi torna su questa pagina e tocca “Apri in Plate Jam” per giocare la sfida.',
       invalid: 'Questo link di sfida è incompleto. Chiedi al tuo amico di rimandarlo!',
       noChallenge: 'Scarica Plate Jam e sfida i tuoi amici!',
       seconds: '{s} s',
@@ -64,7 +63,7 @@ var PLATEJAM_CONFIG = {
       appStore: 'Descargar en App Store',
       iphoneSoon: 'iPhone: muy pronto',
       play: 'Disponible en Google Play',
-      howto: '¿Ya tienes Plate Jam? Toca «Abrir en Plate Jam». ¿No lo tienes? Descárgalo en Google Play, vuelve a esta página y toca «Abrir en Plate Jam» para jugar el reto.',
+      howto: '¿Ya tienes Plate Jam? Toca «Abrir en Plate Jam». ¿No lo tienes? Descárgalo, vuelve a esta página y toca «Abrir en Plate Jam» para jugar el reto.',
       invalid: 'Este enlace de reto está incompleto. ¡Pide a tu amigo que te lo reenvíe!',
       noChallenge: '¡Descarga Plate Jam y reta a tus amigos!',
       seconds: '{s} s',
@@ -81,7 +80,7 @@ var PLATEJAM_CONFIG = {
       appStore: 'Laden im App Store',
       iphoneSoon: 'iPhone: bald verfügbar',
       play: 'Jetzt bei Google Play',
-      howto: 'Hast du Plate Jam schon? Tippe auf „In Plate Jam öffnen“. Neu hier? Hol es dir bei Google Play, komm dann auf diese Seite zurück und tippe auf „In Plate Jam öffnen“, um das Duell zu spielen.',
+      howto: 'Hast du Plate Jam schon? Tippe auf „In Plate Jam öffnen“. Neu hier? Lade es herunter, komm dann auf diese Seite zurück und tippe auf „In Plate Jam öffnen“, um das Duell zu spielen.',
       invalid: 'Dieser Duell-Link ist unvollständig. Lass ihn dir nochmal schicken!',
       noChallenge: 'Hol dir Plate Jam und fordere deine Freunde heraus!',
       seconds: '{s} s',
@@ -98,7 +97,7 @@ var PLATEJAM_CONFIG = {
       appStore: 'Télécharger dans l’App Store',
       iphoneSoon: 'iPhone : bientôt disponible',
       play: 'Disponible sur Google Play',
-      howto: 'Tu as déjà Plate Jam ? Touche « Ouvrir dans Plate Jam ». Tu ne l’as pas encore ? Télécharge-le sur Google Play, puis reviens sur cette page et touche « Ouvrir dans Plate Jam » pour relever le défi.',
+      howto: 'Tu as déjà Plate Jam ? Touche « Ouvrir dans Plate Jam ». Tu ne l’as pas encore ? Télécharge-le, puis reviens sur cette page et touche « Ouvrir dans Plate Jam » pour relever le défi.',
       invalid: 'Ce lien de défi est incomplet. Demande à ton ami de le renvoyer !',
       noChallenge: 'Télécharge Plate Jam et défie tes amis !',
       seconds: '{s} s',
@@ -115,7 +114,7 @@ var PLATEJAM_CONFIG = {
       appStore: 'Unduh di App Store',
       iphoneSoon: 'iPhone: segera hadir',
       play: 'Dapatkan di Google Play',
-      howto: 'Sudah punya Plate Jam? Ketuk “Buka di Plate Jam”. Belum punya? Unduh di Google Play, lalu kembali ke halaman ini dan ketuk “Buka di Plate Jam” untuk memainkan tantangannya.',
+      howto: 'Sudah punya Plate Jam? Ketuk “Buka di Plate Jam”. Belum punya? Unduh dulu, lalu kembali ke halaman ini dan ketuk “Buka di Plate Jam” untuk memainkan tantangannya.',
       invalid: 'Tautan tantangan ini tidak lengkap. Minta temanmu mengirimnya lagi!',
       noChallenge: 'Unduh Plate Jam dan tantang teman-temanmu!',
       seconds: '{s} dtk',
@@ -132,7 +131,7 @@ var PLATEJAM_CONFIG = {
       appStore: 'Download in de App Store',
       iphoneSoon: 'iPhone: binnenkort',
       play: 'Ontdek het op Google Play',
-      howto: 'Heb je Plate Jam al? Tik op “Openen in Plate Jam”. Nog niet? Download het via Google Play, kom dan terug naar deze pagina en tik op “Openen in Plate Jam” om het duel te spelen.',
+      howto: 'Heb je Plate Jam al? Tik op “Openen in Plate Jam”. Nog niet? Download het, kom dan terug naar deze pagina en tik op “Openen in Plate Jam” om het duel te spelen.',
       invalid: 'Deze duellink is onvolledig. Vraag je vriend om hem opnieuw te sturen!',
       noChallenge: 'Download Plate Jam en daag je vrienden uit!',
       seconds: '{s}s',
@@ -149,7 +148,7 @@ var PLATEJAM_CONFIG = {
       appStore: 'Pobierz z App Store',
       iphoneSoon: 'iPhone: już wkrótce',
       play: 'Pobierz z Google Play',
-      howto: 'Masz już Plate Jam? Dotknij przycisku „Otwórz w Plate Jam”. Jeszcze nie masz? Pobierz grę z Google Play, wróć na tę stronę i dotknij przycisku „Otwórz w Plate Jam”, aby podjąć wyzwanie.',
+      howto: 'Masz już Plate Jam? Dotknij przycisku „Otwórz w Plate Jam”. Jeszcze nie masz? Pobierz grę, wróć na tę stronę i dotknij przycisku „Otwórz w Plate Jam”, aby podjąć wyzwanie.',
       invalid: 'Link do wyzwania jest niepełny. Poproś znajomego, żeby wysłał go jeszcze raz!',
       noChallenge: 'Pobierz Plate Jam i rzuć wyzwanie znajomym!',
       seconds: '{s} s',
@@ -166,7 +165,7 @@ var PLATEJAM_CONFIG = {
       appStore: 'Baixar na App Store',
       iphoneSoon: 'iPhone: em breve',
       play: 'Disponível no Google Play',
-      howto: 'Já tem o Plate Jam? Toque em “Abrir no Plate Jam”. Ainda não tem? Baixe no Google Play, volte a esta página e toque em “Abrir no Plate Jam” para jogar o desafio.',
+      howto: 'Já tem o Plate Jam? Toque em “Abrir no Plate Jam”. Ainda não tem? Baixe o jogo, volte a esta página e toque em “Abrir no Plate Jam” para jogar o desafio.',
       invalid: 'Este link de desafio está incompleto. Peça para seu amigo mandar de novo!',
       noChallenge: 'Baixe o Plate Jam e desafie seus amigos!',
       seconds: '{s}s',
@@ -183,7 +182,7 @@ var PLATEJAM_CONFIG = {
       appStore: 'App Store’dan indirin',
       iphoneSoon: 'iPhone: çok yakında',
       play: 'Google Play’den indirin',
-      howto: 'Plate Jam zaten yüklü mü? “Plate Jam’de aç” düğmesine dokun. Henüz yok mu? Google Play’den indir, sonra bu sayfaya dön ve düelloyu oynamak için “Plate Jam’de aç” düğmesine dokun.',
+      howto: 'Plate Jam zaten yüklü mü? “Plate Jam’de aç” düğmesine dokun. Henüz yok mu? Oyunu indir, sonra bu sayfaya dön ve düelloyu oynamak için “Plate Jam’de aç” düğmesine dokun.',
       invalid: 'Bu düello bağlantısı eksik. Arkadaşından tekrar göndermesini iste!',
       noChallenge: 'Plate Jam’i indir ve arkadaşlarına meydan oku!',
       seconds: '{s} s',
